@@ -1,0 +1,44 @@
+[
+  {
+    "id": "place-1",
+    "name": "Cliffs of Moher",
+    "region": "County Clare",
+    "description": "Towering sea cliffs rising 214 metres above the Atlantic, offering breathtaking views and rich birdlife along the Wild Atlantic Way.",
+    "bestTime": "May to September"
+  },
+  {
+    "id": "place-2",
+    "name": "Ring of Kerry",
+    "region": "County Kerry",
+    "description": "A scenic 179-kilometre circular route through mountains, lakes, and coastal villages — one of Ireland's most iconic drives.",
+    "bestTime": "June to September"
+  },
+  {
+    "id": "place-3",
+    "name": "Giant's Causeway",
+    "region": "County Antrim",
+    "description": "A UNESCO World Heritage site of hexagonal basalt columns formed by ancient volcanic activity, steeped in legend.",
+    "bestTime": "April to October"
+  },
+  {
+    "id": "place-4",
+    "name": "Dublin City",
+    "region": "County Dublin",
+    "description": "Ireland's vibrant capital blends literary heritage, Georgian architecture, world-class museums, and a thriving food scene.",
+    "bestTime": "Year-round"
+  },
+  {
+    "id": "place-5",
+    "name": "Galway",
+    "region": "County Galway",
+    "description": "The cultural heart of the west, known for colourful streets, traditional music sessions, and proximity to Connemara.",
+    "bestTime": "May to September"
+  },
+  {
+    "id": "place-6",
+    "name": "Killarney National Park",
+    "region": "County Kerry",
+    "description": "Ancient woodlands, lakes, and mountains surrounding Muckross House — perfect for hiking, cycling, and boat trips.",
+    "bestTime": "April to October"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "wellness-1",
+    "title": "Walk the Wild Atlantic Way",
+    "tip": "Coastal walking boosts cardiovascular health and mental clarity. Even a 30-minute daily walk along Ireland's shores can reduce stress and improve sleep quality.",
+    "category": "Movement"
+  },
+  {
+    "id": "wellness-2",
+    "title": "Eat Seasonal and Local",
+    "tip": "Irish farms produce excellent seasonal vegetables, fish, and dairy. Building meals around fresh, local ingredients supports nutrition and sustainable habits.",
+    "category": "Nutrition"
+  },
+  {
+    "id": "wellness-3",
+    "title": "Prioritise Restful Sleep",
+    "tip": "A consistent sleep schedule — even on weekends — helps regulate mood, memory, and immune function. Aim for seven to nine hours in a cool, dark room.",
+    "category": "Sleep"
+  },
+  {
+    "id": "wellness-4",
+    "title": "Practice Mindful Pauses",
+    "tip": "Take five minutes daily to breathe deeply, notice your surroundings, or sit quietly. Mindfulness reduces anxiety and improves focus throughout the day.",
+    "category": "Mindfulness"
+  },
+  {
+    "id": "wellness-5",
+    "title": "Stay Connected",
+    "tip": "Strong social ties are linked to longer, healthier lives. Share a cup of tea, join a local club, or call a friend — community is medicine.",
+    "category": "Connection"
+  },
+  {
+    "id": "wellness-6",
+    "title": "Hydrate Through the Day",
+    "tip": "Drinking enough water supports energy, digestion, and skin health. Keep a reusable bottle handy, especially during outdoor activities.",
+    "category": "Hydration"
+  }
+]

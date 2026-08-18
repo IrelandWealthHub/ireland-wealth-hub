@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --forest: #0b3d2e;
+  --emerald: #1a6b4f;
+  --gold: #c9a227;
+  --amber: #e8a838;
+  --cream: #f5f0e1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-forest text-cream font-sans antialiased;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass-card {
+    @apply rounded-2xl border border-gold/20 bg-forest/60 backdrop-blur-md;
+  }
+}

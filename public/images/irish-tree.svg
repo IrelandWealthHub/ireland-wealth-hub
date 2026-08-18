@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3D2817"/>
+      <stop offset="50%" stop-color="#5C3D2E"/>
+      <stop offset="100%" stop-color="#3D2817"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0B3D2E"/>
+      <stop offset="50%" stop-color="#1A6B4F"/>
+      <stop offset="100%" stop-color="#2D8B66"/>
+    </linearGradient>
+  </defs>
+  <!-- Trunk -->
+  <path d="M185 500 L185 280 Q190 250 200 240 Q210 250 215 280 L215 500 Z" fill="url(#trunkGrad)"/>
+  <!-- Roots -->
+  <path d="M170 500 Q160 480 150 500 M230 500 Q240 480 250 500" stroke="#3D2817" stroke-width="8" fill="none"/>
+  <!-- Main canopy -->
+  <ellipse cx="200" cy="180" rx="140" ry="120" fill="url(#leafGrad)" opacity="0.9"/>
+  <ellipse cx="160" cy="200" rx="80" ry="70" fill="#1A6B4F" opacity="0.8"/>
+  <ellipse cx="240" cy="200" rx="80" ry="70" fill="#1A6B4F" opacity="0.8"/>
+  <ellipse cx="200" cy="140" rx="100" ry="80" fill="#2D8B66" opacity="0.7"/>
+  <!-- Branches -->
+  <path d="M200 240 Q120 200 80 160" stroke="#5C3D2E" stroke-width="6" fill="none"/>
+  <path d="M200 240 Q280 200 320 160" stroke="#5C3D2E" stroke-width="6" fill="none"/>
+  <path d="M200 260 Q160 220 130 190" stroke="#5C3D2E" stroke-width="4" fill="none"/>
+  <path d="M200 260 Q240 220 270 190" stroke="#5C3D2E" stroke-width="4" fill="none"/>
+</svg>

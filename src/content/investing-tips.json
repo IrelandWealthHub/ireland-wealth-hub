@@ -1,0 +1,38 @@
+[
+  {
+    "id": "invest-1",
+    "title": "Start with an Emergency Fund",
+    "tip": "Before investing, aim to set aside three to six months of essential expenses in an accessible savings account. This buffer protects your long-term investments from unexpected life events.",
+    "category": "Foundations"
+  },
+  {
+    "id": "invest-2",
+    "title": "Understand Compound Growth",
+    "tip": "Small, regular contributions invested over decades can grow significantly through compound returns. Time in the market often matters more than timing the market.",
+    "category": "Growth"
+  },
+  {
+    "id": "invest-3",
+    "title": "Diversify Your Holdings",
+    "tip": "Spreading investments across different asset classes, sectors, and regions can help reduce risk. Avoid putting all your resources into a single stock or sector.",
+    "category": "Risk Management"
+  },
+  {
+    "id": "invest-4",
+    "title": "Keep Fees Low",
+    "tip": "Management fees, platform charges, and trading costs eat into returns over time. Compare fee structures before choosing funds, ETFs, or investment platforms.",
+    "category": "Costs"
+  },
+  {
+    "id": "invest-5",
+    "title": "Invest in What You Understand",
+    "tip": "If you cannot explain how an investment works in simple terms, take time to learn before committing capital. Education reduces costly mistakes.",
+    "category": "Education"
+  },
+  {
+    "id": "invest-6",
+    "title": "Review and Rebalance Periodically",
+    "tip": "Check your portfolio once or twice a year to ensure it still matches your goals and risk tolerance. Rebalancing helps maintain your intended asset allocation.",
+    "category": "Maintenance"
+  }
+]

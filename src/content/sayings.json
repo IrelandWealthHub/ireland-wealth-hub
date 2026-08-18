@@ -1,0 +1,50 @@
+[
+  {
+    "id": "saying-1",
+    "irish": "Is fearr Gaeilge briste, ná Béarla clíste.",
+    "english": "Broken Irish is better than clever English.",
+    "meaning": "Making an effort in your own culture and language matters more than perfect polish elsewhere."
+  },
+  {
+    "id": "saying-2",
+    "irish": "Ní neart go cur le chéile.",
+    "english": "There is no strength without unity.",
+    "meaning": "Community and cooperation build lasting prosperity."
+  },
+  {
+    "id": "saying-3",
+    "irish": "Mol an óige agus tiocfaidh sí.",
+    "english": "Praise the young and they will flourish.",
+    "meaning": "Encouragement and education compound over generations."
+  },
+  {
+    "id": "saying-4",
+    "irish": "Ar scáth a chéile a mhaireann na daoine.",
+    "english": "People live in each other's shelter.",
+    "meaning": "We thrive through mutual support and shared responsibility."
+  },
+  {
+    "id": "saying-5",
+    "irish": "Ní thagann ciall roimh aois.",
+    "english": "Sense does not come before age.",
+    "meaning": "Patience and experience are essential to wise decisions."
+  },
+  {
+    "id": "saying-6",
+    "irish": "Tús maith leath na hoibre.",
+    "english": "A good start is half the work.",
+    "meaning": "Starting early and consistently is the foundation of success."
+  },
+  {
+    "id": "saying-7",
+    "irish": "Is maith an scéalaí an aimsir.",
+    "english": "Time is a good storyteller.",
+    "meaning": "Long-term investing and habits reveal their true value over time."
+  },
+  {
+    "id": "saying-8",
+    "irish": "Níl aon tinteán mar do thinteán féin.",
+    "english": "There's no hearth like your own hearth.",
+    "meaning": "Home, security, and a solid financial foundation give peace of mind."
+  }
+]
